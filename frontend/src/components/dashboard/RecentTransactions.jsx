@@ -28,7 +28,7 @@ export const RecentTransactions = () => {
       setLoading(false);
     };
     getRecentExp();
-  }, []);
+  }, [profile?.email]);
 
   return (
     <>

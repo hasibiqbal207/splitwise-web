@@ -12,7 +12,7 @@ import {
   Stack,
   Button,
 } from "@mui/material";
-import React, { useState } from "react";
+import { useState } from "react";
 import useResponsive from "../../theme/hooks/useResponsive";
 import PropTypes from "prop-types";
 import {

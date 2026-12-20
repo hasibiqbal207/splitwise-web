@@ -2,7 +2,6 @@ import {
   Box,
   FormControlLabel,
   FormGroup,
-  Grid,
   Switch,
   Typography,
 } from "@mui/material";
@@ -95,7 +94,7 @@ export const CalenderExpenseGraph = () => {
       setLoading(false);
     };
     getUserDetails();
-  }, []);
+  }, [profile?.email]);
   return (
     <>
       {loading ? (

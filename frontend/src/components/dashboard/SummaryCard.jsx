@@ -1,10 +1,9 @@
 import { Box, Grid, Stack, styled, Typography } from "@mui/material";
-import React from "react";
 import { convertToCurrency } from "../../utils/helper";
 import Iconify from "../Iconify";
 
 export const SummaryCards = ({ userTotalExp }) => {
-  const LabelIconStyle = styled("div")(({ theme }) => ({
+  const LabelIconStyle = styled("div")(() => ({
     borderRadius: 60,
     width: 60,
     height: 60,

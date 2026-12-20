@@ -72,7 +72,7 @@ The frontend is a modern, responsive web application built with:
    # Configure your .env file with MongoDB URI and other settings
    npm run dev
    ```
-   The backend API will be available at `http://localhost:4004`
+   The backend API will be available at `http://localhost:4002`
 
 3. **Start the Frontend** (in a new terminal):
    ```bash
@@ -80,12 +80,12 @@ The frontend is a modern, responsive web application built with:
    npm install
    npm run dev
    ```
-   The frontend application will be available at `http://localhost:5173`
+   The frontend application will be available at `http://localhost:6002`
 
 4. **Access the Application**:
-   - Frontend: http://localhost:5173
-   - Backend API: http://localhost:4004/api/v1
-   - API Documentation: http://localhost:4004/api-docs
+   - Frontend: http://localhost:6002
+   - Backend API: http://localhost:4002/api/v1
+   - API Documentation: http://localhost:4002/api-docs
 
 ### Docker Deployment
 

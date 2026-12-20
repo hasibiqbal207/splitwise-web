@@ -1,6 +1,5 @@
 import { Box, Typography  } from "@mui/material";
-import React, {useState, useEffect } from "react";
-import { useParams } from "react-router-dom";
+import { useState, useEffect } from "react";
 import {
   getUserCategoryExpenseService,
 } from "../../services/expense.service.js";
@@ -11,7 +10,6 @@ import ChartDataLabels from "chartjs-plugin-datalabels";
 import "chart.js/auto";
 import { convertToCurrency } from "../../utils/helper";
 export const CategoryExpenseChart = () => {
-  const params = useParams();
   const [alert, setAlert] = useState(false);
   const [alertMessage, setAlertMessage] = useState();
   const [loading, setLoading] = useState(true);
@@ -73,7 +71,7 @@ export const CategoryExpenseChart = () => {
       setLoading(false);
     };
     getGroupCategoryExpense();
-  }, []);
+  }, [profile?.email]);
 
   return (
     <>

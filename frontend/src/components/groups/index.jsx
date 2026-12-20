@@ -42,7 +42,7 @@ export default function Group() {
 
   const checkActive = (split) => {
     for (const key in split) {
-      if (split.hasOwnProperty(key)) {
+      if (Object.prototype.hasOwnProperty.call(split, key)) {
         if (Math.round(split[key]) != 0) return true;
       }
     }

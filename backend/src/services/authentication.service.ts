@@ -61,7 +61,7 @@ export const updatePasswordInDatabase = async (
 
   if (!user) {
     const error = new Error("User does not exist!");
-    (error as any).status = 400;
+    (error as Error & { status?: number }).status = 400;
     throw error;
   }
 
@@ -73,7 +73,7 @@ export const updatePasswordInDatabase = async (
   const isPasswordValid = await bcrypt.compare(oldPassword, user.password);
   if (!isPasswordValid) {
     const error = new Error("Old password does not match");
-    (error as any).status = 400;
+    (error as Error & { status?: number }).status = 400;
     throw error;
   }
 

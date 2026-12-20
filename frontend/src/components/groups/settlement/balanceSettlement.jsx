@@ -74,7 +74,7 @@ const BalanceSettlement = ({
     },
   });
 
-  const { errors, touched, values, isSubmitting, handleSubmit, getFieldProps, setFieldValue } = formik;
+  const { errors, touched, values, handleSubmit, getFieldProps, setFieldValue } = formik;
 
   return (
     <>

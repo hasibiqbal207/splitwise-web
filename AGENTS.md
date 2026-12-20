@@ -9,7 +9,7 @@ Monorepo containing the full-stack Splitwise Web app:
 - Install both packages: `npm run install:all`
 - Run dev servers (separate terminals): `npm run dev:backend` and `npm run dev:frontend`
 - Build both: `npm run build` (`npm run build:backend`, `npm run build:frontend`)
-- Lint frontend: `npm run lint:frontend`
+- Lint both: `npm run lint` (`npm run lint:backend`, `npm run lint:frontend`)
 
 ## Cross-Stack Contracts
 
@@ -23,4 +23,4 @@ Monorepo containing the full-stack Splitwise Web app:
 
 - Never commit `.env` files or secrets. Whenever you add or rename an env var, update the matching `.env.example` file.
 - Whenever you add or change a backend endpoint, update the matching YAML spec in `backend/docs/swagger-docs/` and check callers in `frontend/src/api/`.
-- Run `npm run build` before finishing any non-trivial change.
+- Run `npm run lint` and `npm run build` before finishing any non-trivial change.

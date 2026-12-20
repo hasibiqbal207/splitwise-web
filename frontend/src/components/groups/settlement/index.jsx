@@ -1,9 +1,8 @@
 import { Grid, Typography } from "@mui/material";
 import { Box } from "@mui/system";
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { getGroupSettleService } from "../../../services/group.service.js";
-import useResponsive from "../../../theme/hooks/useResponsive";
 
 import AlertBanner from "../../AlertBanner";
 import Iconify from "../../Iconify";
@@ -19,8 +18,6 @@ export const GroupSettlements = ({ currencyType }) => {
   const [alertMessage, setAlertMessage] = useState();
   const [loading, setLoading] = useState(true);
   const [groupSettlement, setGroupSettlement] = useState([]);
-
-  const mdUp = useResponsive("up", "md");
 
   useEffect(() => {
     const getGroupSettlement = async () => {

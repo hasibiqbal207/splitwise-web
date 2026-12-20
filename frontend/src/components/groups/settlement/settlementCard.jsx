@@ -3,7 +3,7 @@ import { Box } from "@mui/system";
 import useResponsive from "../../../theme/hooks/useResponsive";
 import { convertToCurrency, currencyFind } from "../../../utils/helper";
 import BalanceSettlement from "./balanceSettlement";
-import React, { useState } from "react";
+import { useState } from "react";
 import configData from "../../../config/config.json";
 import gravatarUrl from "gravatar-url";
 

@@ -5,7 +5,7 @@ import {
   Switch,
   Typography,
 } from "@mui/material";
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import {
   getGroupDailyExpenseService,
@@ -93,7 +93,7 @@ const GroupMonthlyGraph = () => {
       setLoading(false);
     };
     getGroupMonthlyExpense();
-  }, []);
+  }, [params.groupId]);
   return (
     <>
       {loading ? (

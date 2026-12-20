@@ -17,7 +17,6 @@
 
 ## Rules
 
-- This app runs and builds via **Vite** (ignore `react-scripts` still listed in `package.json`).
 - All browser-exposed env vars must start with `VITE_` and be documented in `frontend/.env.example`.
-- Keep touched files clean under ESLint (`npx eslint <file>`); full-repo `npm run lint` currently has pre-existing errors.
+- Keep changes clean under `npm run lint` (`--max-warnings 0`).
 - No `test` script is configured yet (even though `@testing-library/*` is installed).

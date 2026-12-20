@@ -15,7 +15,6 @@ import {
 import Iconify from "../Iconify";
 import { updatePassword } from "../../services/authentication.service.js";
 
-import useResponsive from "../../theme/hooks/useResponsive";
 import { LoadingButton } from "@mui/lab";
 import { useState } from "react";
 import AlertBanner from "../AlertBanner";
@@ -33,8 +32,6 @@ export default function ChangePassword({
   showHomeAlert,
   homeAlertMessage,
 }) {
-  const smUp = useResponsive("up", "sm");
-
   const [showAlert, setShowAlert] = useState(false);
   const [alertMessage, setAlertMessage] = useState(" ");
 

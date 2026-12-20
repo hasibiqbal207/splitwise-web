@@ -8,7 +8,6 @@ import { LoadingButton } from "@mui/lab";
 import Iconify from "../Iconify";
 import { editUser } from "../../services/authentication.service.js";
 
-import useResponsive from "../../theme/hooks/useResponsive";
 import PropTypes from "prop-types";
 import AlertBanner from "../AlertBanner";
 
@@ -27,8 +26,6 @@ export default function EditForm({
   showHomeAlert,
   homeAlertMessage,
 }) {
-  const smUp = useResponsive("up", "sm");
-
   const [showAlert, setShowAlert] = useState(false);
   const [alertMessage, setAlertMessage] = useState(" ");
 

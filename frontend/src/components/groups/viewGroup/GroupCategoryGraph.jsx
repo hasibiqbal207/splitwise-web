@@ -1,5 +1,5 @@
 import { Typography } from "@mui/material";
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { getGroupCategoryExpenseService } from "../../../services/expense.service.js";
 import AlertBanner from "../../AlertBanner";
@@ -70,7 +70,7 @@ const GroupCategoryGraph = (currencyType) => {
       setLoading(false);
     };
     getGroupCategoryExpense();
-  }, []);
+  }, [params.groupId]);
 
   return (
     <>

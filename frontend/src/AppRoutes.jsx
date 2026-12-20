@@ -1,4 +1,3 @@
-import React from "react";
 import {
   BrowserRouter as Router,
   Routes,
@@ -6,8 +5,6 @@ import {
   Navigate,
 } from "react-router-dom";
 import configData from "./config/config.json";
-
-import LogoOnlyLayout from "./components/layouts/LogoOnlyLayout";
 
 //Pages
 import Login from "./components/login/Login.jsx";

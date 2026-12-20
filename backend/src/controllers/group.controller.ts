@@ -121,7 +121,7 @@ export const editGroup = handleAsync(async (req: Request, res: Response) => {
       }
 
       //Check if a new group member is added to the gorup and missing in the split
-      if (!updatedGroup.split.hasOwnProperty(memberEmail)) {
+      if (!Object.prototype.hasOwnProperty.call(updatedGroup.split, memberEmail)) {
         //adding the missing members to the split and init with value 0
         updatedGroup.split[memberEmail] = 0;
       }

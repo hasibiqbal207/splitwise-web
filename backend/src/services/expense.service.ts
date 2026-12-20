@@ -80,7 +80,7 @@ export const updateExpense = async (
 };
 
 // Get daily expenses for a user
-export const getDailyExpense = async (email: string): Promise<any[]> => {
+export const getDailyExpense = async (email: string): Promise<unknown[]> => {
   return await ExpenseModel.aggregate([
     {
       $match: {
@@ -106,7 +106,7 @@ export const getDailyExpense = async (email: string): Promise<any[]> => {
 };
 
 // Get monthly expenses for a user
-export const getMonthlyExpense = async (email: string): Promise<any[]> => {
+export const getMonthlyExpense = async (email: string): Promise<unknown[]> => {
   return await ExpenseModel.aggregate([
     {
       $match: { expenseMembers: email },
@@ -125,7 +125,7 @@ export const getMonthlyExpense = async (email: string): Promise<any[]> => {
 };
 
 // Get daily expenses for a group
-export const getGroupDailyExpense = async (groupId: string): Promise<any[]> => {
+export const getGroupDailyExpense = async (groupId: string): Promise<unknown[]> => {
   return await ExpenseModel.aggregate([
     {
       $match: {
@@ -153,7 +153,7 @@ export const getGroupDailyExpense = async (groupId: string): Promise<any[]> => {
 // Get monthly expenses for a group
 export const getGroupMonthlyExpense = async (
   groupId: string
-): Promise<any[]> => {
+): Promise<unknown[]> => {
   return await ExpenseModel.aggregate([
     {
       $match: { groupId },
@@ -174,7 +174,7 @@ export const getGroupMonthlyExpense = async (
 // Get expenses by category for a user
 export const getUserExpenseByCategory = async (
   email: string
-): Promise<any[]> => {
+): Promise<unknown[]> => {
   return await ExpenseModel.aggregate([
     {
       $match: { expenseMembers: email },
@@ -192,7 +192,7 @@ export const getUserExpenseByCategory = async (
 // Get expenses by category for a group
 export const getGroupExpenseByCategory = async (
   groupId: string
-): Promise<any[]> => {
+): Promise<unknown[]> => {
   return await ExpenseModel.aggregate([
     {
       $match: { groupId },
@@ -217,7 +217,7 @@ export const getRecentExpensesByUser = async (
 };
 
 // Get all transactions for a user (both expenses and settlements)
-export const getAllUserTransactions = async (email: string): Promise<any[]> => {
+export const getAllUserTransactions = async (email: string): Promise<unknown[]> => {
   // Get all expenses where user is a member
   const expenses = await ExpenseModel.find({ 
     expenseMembers: email 

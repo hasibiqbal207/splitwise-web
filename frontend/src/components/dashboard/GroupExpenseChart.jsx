@@ -59,9 +59,6 @@ export const GroupExpenseChart = () => {
   useEffect(() => {
     const getGroupExpense = async () => {
       setLoading(true);
-      const userIdJson = {
-        user: profile.email,
-      };
       const group_exp = await getUserGroupsService(
         profile,
         setAlert,
@@ -71,6 +68,7 @@ export const GroupExpenseChart = () => {
       setLoading(false);
     };
     getGroupExpense();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (

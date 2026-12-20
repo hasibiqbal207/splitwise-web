@@ -5,20 +5,18 @@ import { getUserGroupsService } from "../../services/group.service.js";
 import Loading from "../Loading";
 import { CalenderExpenseGraph } from "./CalenderExpenseGraph";
 import { CategoryExpenseChart } from "./CategoryExpenseGraph";
-import { EndMessage } from "./EndMessage";
 import { GroupExpenseChart } from "./GroupExpenseChart";
 import { RecentTransactions } from "./RecentTransactions";
 import { SummaryCards } from "./SummaryCard";
 import { WelcomeMessage } from "./WelcomeMessage";
 import { Link,Link as RouterLink } from "react-router-dom";
 import configData from "../../config/config.json";
-import AlertBanner from "../AlertBanner";
 
 export default function Dashboard() {
   const [loading, setLoading] = useState(true);
   const profile = JSON.parse(localStorage.getItem("profile"));
-  const [alert, setAlert] = useState(false);
-  const [alertMessage, setAlertMessage] = useState("");
+  const [, setAlert] = useState(false);
+  const [, setAlertMessage] = useState("");
   const [userExp, setUserExp] = useState();
   const [newUser, setNewUser] = useState(false);
 
@@ -39,6 +37,7 @@ export default function Dashboard() {
       setLoading(false);
     };
     getUserDetails();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (

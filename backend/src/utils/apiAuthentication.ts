@@ -9,7 +9,7 @@ interface CustomError extends Error {
 interface UserPayload {
   id: string;
   email: string;
-  [key: string]: any;
+  [key: string]: unknown;
 }
 
 export interface AuthRequest extends Request {

@@ -20,7 +20,7 @@ import gravatarUrl from "gravatar-url";
 import configData from "../../config/config.json";
 
 
-const CategoryStyle = styled("div")(({ theme }) => ({
+const CategoryStyle = styled("div")(() => ({
   zIndex: 9,
   width: 35,
   height: 32,
@@ -52,7 +52,6 @@ export default function GroupCards({
   currencyType,
   groupCategory,
   isGroupActive,
-  icon,
   color = "primary",
   sx,
   ...other

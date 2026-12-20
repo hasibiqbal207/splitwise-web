@@ -90,7 +90,7 @@ export const addExpense = handleAsync(async (req: Request, res: Response) => {
 export const editExpense = handleAsync(async (req: Request, res: Response) => {
   const newExpenseData = req.body;
 
-  let previousExpense = await getExpenseById(newExpenseData.id);
+  const previousExpense = await getExpenseById(newExpenseData.id);
 
   if (
     !previousExpense ||
@@ -163,7 +163,7 @@ export const editExpense = handleAsync(async (req: Request, res: Response) => {
 }, "Failed to edit the expense");
 
 export const viewExpense = handleAsync(async (req: Request, res: Response) => {
-  let expense = await getExpenseById(req.body.id);
+  const expense = await getExpenseById(req.body.id);
 
   if (!expense) {
     const error: CustomError = new Error("No expense present for the Id");
@@ -179,7 +179,7 @@ export const viewExpense = handleAsync(async (req: Request, res: Response) => {
 export const deleteExpense = handleAsync(
   async (req: Request, res: Response) => {
     const expenseId = req.body.id;
-    let expense = await getExpenseById(expenseId);
+    const expense = await getExpenseById(expenseId);
 
     if (!expense) {
       const error: CustomError = new Error("No expense present for the Id");

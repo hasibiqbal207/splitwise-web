@@ -130,6 +130,7 @@ export const EditGroup = () => {
       }
     };
     getEmails();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const handleDeleteClick = () => {
@@ -246,7 +247,7 @@ export const EditGroup = () => {
                       )}
                       MenuProps={MenuProps}
                     >
-                      {emailList.map((user, index) => (
+                      {emailList.map((user) => (
                         <MenuItem key={uuidv4()} value={user.email}>
                           {user.name} - <Typography sx={{ color: "gray" }}>[{user.email}] </Typography>
                         </MenuItem>

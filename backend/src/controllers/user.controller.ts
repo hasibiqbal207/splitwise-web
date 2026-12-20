@@ -116,7 +116,7 @@ export const getAllUsers = handleAsync(async (req: Request, res: Response) => {
     throw error;
   }
 
-  let emailList = users.map((user) => ({
+  const emailList = users.map((user) => ({
     name: user.firstName + " " + user.lastName,
     email: user.email,
   }));

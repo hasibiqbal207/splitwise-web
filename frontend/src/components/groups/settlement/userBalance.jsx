@@ -2,7 +2,6 @@ import {
   Box, 
   Grid, 
   Typography, 
-  Divider, 
   Card, 
   CardContent, 
   Stack, 
@@ -11,7 +10,7 @@ import {
   Tab, 
   Chip 
 } from "@mui/material";
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { getUserBalanceService } from "../../../services/group.service.js";
 import { getAllUserTransactionsService } from "../../../services/expense.service.js";
 import AlertBanner from "../../AlertBanner";
@@ -53,7 +52,7 @@ export const UserBalance = () => {
   const [transactions, setTransactions] = useState([]);
   const [noTransactions, setNoTransactions] = useState(true);
   const [tabValue, setTabValue] = useState(0);
-  const [currentGroup, setCurrentGroup] = useState(null);
+  const [, setCurrentGroup] = useState(null);
   
   const profile = JSON.parse(localStorage.getItem("profile"));
   const email = profile?.email;
@@ -239,7 +238,7 @@ export const UserBalance = () => {
                   }}
                 />
                 <Typography fontSize={18} textAlign={"center"} my={1}>
-                  You're all settled up in this group!
+                  You&apos;re all settled up in this group!
                 </Typography>
               </Grid>
             ) : (

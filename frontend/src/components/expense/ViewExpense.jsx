@@ -3,7 +3,6 @@ import {
   Button,
   Container,
   Grid,
-  styled,
   Typography,
 } from "@mui/material";
 import { useEffect, useState } from "react";
@@ -33,13 +32,6 @@ export const ViewExpense = () => {
     "success",
   ]);
   const [expenseDate, setExpenseDate] = useState();
-  const TextStyle = styled("span")(({ theme }) => ({
-    marginLeft: 5,
-    padding: 6,
-    background: theme.palette["primary"].lighter,
-    color: theme.palette["primary"].darker,
-    borderRadius: 5,
-  }));
 
   useEffect(() => {
     const getExpenseDetails = async () => {
@@ -61,7 +53,7 @@ export const ViewExpense = () => {
     };
 
     getExpenseDetails();
-  }, []);
+  }, [expenseId]);
 
   return (
     <>

@@ -188,7 +188,7 @@ export default function Creategroup() {
                       )}
                       MenuProps={MenuProps}
                     >
-                      {emailList.map((user, index) => (
+                      {emailList.map((user) => (
                         <MenuItem key={user.email} value={user.email}>
                           {user.name} - <Typography sx={{ color: "gray" }}>[{user.email}] </Typography>
                         </MenuItem>

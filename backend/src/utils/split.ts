@@ -93,7 +93,7 @@ export const splitNewExpense = async (
   expenseAmount: number,
   expenseOwner: string,
   expenseMembers: string[]
-): Promise<any> => {
+): Promise<{ success: boolean; message: string }> => {
   try {
     // Find the group by ID
     const group = await findGroupByID(groupId);
@@ -143,7 +143,7 @@ export const revertSplit = async (
   expenseAmount: number,
   expenseOwner: string,
   expenseMembers: string[]
-): Promise<any> => {
+): Promise<{ success: boolean; message: string }> => {
   try {
     // Find the group by ID
     const group = await findGroupByID(groupId);

@@ -6,7 +6,8 @@
 - `npm run dev` — runs `nodemon` (`NODE_ENV=development ts-node-esm src/server.ts`).
 - `npm run build` — cleans `dist/`, runs `NODE_ENV=production tsc`, copies `docs/swagger-docs/` into `dist/docs/`.
 - `npm run prod` — runs `node ./dist/src/server.js`.
-- `npm run format` — formats JS via Prettier (note: `npm run lint` still targets `.js,.jsx` with a legacy `.eslintrc.json` on ESLint v9, and `npm test` is currently a placeholder).
+- `npm run lint` — runs ESLint v9 with TypeScript flat config (`eslint.config.js`) across `src/` and `config/`.
+- `npm run format` — formats `.ts` files via Prettier (note: `npm test` is currently a placeholder until tests are added).
 
 ## Code Structure
 

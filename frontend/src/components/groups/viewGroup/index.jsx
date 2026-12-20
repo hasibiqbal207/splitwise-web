@@ -10,7 +10,7 @@ import {
   styled,
   Typography,
 } from "@mui/material";
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { useParams, Link as RouterLink } from "react-router-dom";
 import { getGroupDetailsService } from "../../../services/group.service.js";
 import { getGroupExpenseService } from "../../../services/expense.service.js";
@@ -43,7 +43,7 @@ export default function ViewGroup() {
   const [alert, setAlert] = useState(false);
   const [alertMessage, setAlertMessage] = useState("");
   const [alertExpense, setAlertExpense] = useState(false);
-  const [alertExpenseMessage, setAlertExpenseMessage] = useState('');
+  const [, setAlertExpenseMessage] = useState('');
   const [showAllExp, setShowAllExp] = useState(false);
   const [expFocus, setExpFocus] = useState(false);
   const [expenses, setExpenses] = useState();
@@ -106,9 +106,9 @@ export default function ViewGroup() {
 
     getGroupDetails();
 
-  }, []);
+  }, [params.groupId]);
 
-  const CategoryStyle = styled("span")(({ theme }) => ({
+  const CategoryStyle = styled("span")(() => ({
     top: 22,
     left: -57,
     zIndex: 10,
@@ -118,7 +118,7 @@ export default function ViewGroup() {
     position: "relative",
   }));
 
-  const LabelIconStyle = styled("div")(({ theme }) => ({
+  const LabelIconStyle = styled("div")(() => ({
     borderRadius: 60,
     width: 60,
     height: 60,
