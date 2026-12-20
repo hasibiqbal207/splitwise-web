@@ -17,7 +17,7 @@ Splitwise Web is a complete expense management platform designed to simplify the
 
 ## 🏗️ Repository Structure
 
-This repository is organized using **git subtree** and contains two main components:
+This repository is a monorepo containing two main components:
 
 ```
 splitwise-web/
