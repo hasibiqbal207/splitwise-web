@@ -14,7 +14,7 @@ function loadYamlFile(filePath: string) {
 }
 
 // Determine the base path based on environment
-const basePath = process.env.NODE_ENV === 'production' ? '../docs' : '../docs';
+const basePath = '../docs';
 
 // Load base OpenAPI YAML file
 const openapiMain = loadYamlFile(`${basePath}/swagger-docs/openapi.yaml`);
