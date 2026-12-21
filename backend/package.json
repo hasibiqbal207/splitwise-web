@@ -9,7 +9,7 @@
     "dev": "nodemon",
     "lint": "eslint src config",
     "format": "prettier --write \"src/**/*.ts\" \"config/**/*.ts\"",
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "tsc && node --test",
     "copy-swagger": "cp -r docs/swagger-docs dist/docs/",
     "prebuild": "rm -rf dist && mkdir -p dist/docs",
     "build": "NODE_ENV=production tsc && npm run copy-swagger",
